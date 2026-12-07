@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Avika Mishra 👋
 
-<!--
-**AvikaM3192730/AvikaM3192730** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student in Pune, India. I build AI projects and full-stack web apps, and I'm learning in public.
 
-Here are some ideas to get you started:
+## Projects
+- **[Before It Breaks](https://before-it-breaks-dashboard.vercel.app/)**: live dashboard, built at a hackathon ([code](https://github.com/AvikaM3192730/24_HACKTHON))
+- **MI_GUARD**: AI-agent security firewall using LangGraph, Groq and Flask, tested against 100 adversarial prompts
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  
+## Tools
+Python · TypeScript · React · Node.js · Supabase · Docker · Groq · Gemini · OpenAI APIs
+
+## Currently
+Learning DSA, contributing to open source, and preparing for internships.
+
+📫 avikamishra366@gmail.com
